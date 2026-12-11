@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat Application</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <aside class="sidebar">
+            <h2>Chat Sessions</h2>
+
+            <button id="newSessionBtn">+ New Session</button>
+
+            <div id="sessionList"></div>
+
+            <div class="settings">
+                <h3>Settings</h3>
+                <input
+                    type="password"
+                    id="apiKey"
+                    placeholder="Enter API Key"
+                >
+                <button id="saveKeyBtn">Save API Key</button>
+            </div>
+        </aside>
+
+        <main class="chat-area">
+            <h2>AI Chat</h2>
+
+            <div id="messages">
+                <p class="welcome">Create a session to start chatting.</p>
+            </div>
+
+            <div id="status"></div>
+
+            <div class="message-input">
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Type your message..."
+                >
+                <button id="sendBtn">Send</button>
+            </div>
+        </main>
+
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>

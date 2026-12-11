@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>CORS Test</h2>
+    <button onclick="testAPI()">Test API</button>
+    <p id="result"></p>
+
+    <script>
+        async function testAPI() {
+            const response = await fetch("http://127.0.0.1:8000/sessions/browser-test", {
+                method: "POST"
+            });
+
+            const data = await response.json();
+            document.getElementById("result").innerText = JSON.stringify(data);
+        }
+    </script>
+</body>
+</html>
